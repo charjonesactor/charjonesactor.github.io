@@ -77,7 +77,11 @@ h2{font-weight:800;text-transform:uppercase;letter-spacing:-.01em;font-size:clam
 .contact a.big:hover{color:var(--soft)}
 .contact .row{margin-top:6vh;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:24px;border-top:1px solid var(--line);padding-top:24px}
 .contact h3{text-transform:uppercase;letter-spacing:.14em;font-size:12px;color:var(--soft);font-weight:500;margin-bottom:6px}
-
+.contact .reps{margin-top:6vh;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:32px;border-top:1px solid var(--line);padding-top:24px}
+.rep img{height:48px;width:auto;max-width:100%;object-fit:contain;object-position:left;display:block;margin-bottom:16px}
+.rep p{overflow-wrap:anywhere}
+.rep strong{font-weight:700}
+  
 /* more page */
 .rsm{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-bottom:8vh}
 .mhead{font-weight:800;text-transform:uppercase;letter-spacing:.06em;font-size:clamp(20px,3vw,32px);padding-bottom:12px;margin:0 0 20px;border-bottom:1px solid var(--line)}
@@ -192,25 +196,45 @@ footer{padding:24px 5vw 32px}.vids{grid-template-columns:1fr}
 
   <!-- CONTACT -->
   <section class="view contact" id="contact">
-    <h2>Contact</h2>
-    <div class="about">
-      <img src="images/digidance.jpg" alt="Char Jones dancing"><!-- change to any photo -->
-      <div>
-        <a class="big" href="mailto:charjonesactor@gmail.com">Email Me</a>
-        <div class="row">
-          <div><h3>Representation</h3><p>Alison Caiola Management<br><a href="mailto:alisoncaiola@gmail.com">Email Manager</a><br>
-            <a class="btn" href="images/Res.pdf" target="_blank" rel="noopener">Download resume</a></p></div>
-          <div><h3>Find me</h3>
-            <p><a href="https://www.instagram.com/charnot" target="_blank" rel="noopener">Instagram</a>
-            <br><a href="https://www.imdb.com/name/nm15708032/" target="_blank" rel="noopener">IMDb</a>
-            <br><a href="https://resumes.actorsaccess.com/charjones" target="_blank" rel="noopener">Actors Access</a>
-            <br><a href="https://app.castingnetworks.com/talent/public-profile/d6741528-69ba-11ed-a803-17445fb00321" target="_blank" rel="noopener">Casting Networks</a>
-            <br><a href="https://www.youtube.com/@charjonesactor/videos" target="_blank" rel="noopener">YouTube</a></p>
-          </div>
+  <h2>Contact</h2>
+  <div class="about">
+    <img src="images/digidance.jpg" alt="Char Jones dancing"><!-- change to any photo -->
+    <div>
+      <a class="big" href="mailto:charjonesactor@gmail.com">Email Me</a>
+
+      <div class="reps">
+        <div class="rep">
+          <img src="images/ACMlogo.png" alt="Alison Caiola Management logo">
+          <h3>Manager</h3>
+          <p><strong>Alison Caiola Management</strong><br>
+            <a href="mailto:alisoncaiola@gmail.com">alisoncaiola@gmail.com</a><br>
+            <a href="tel:+16317869630">631.786.9630</a></p>
+        </div>
+        <div class="rep">
+          <img src="images/RAAlogo.png" alt="Resolute Artists Agency logo">
+          <h3>Legit</h3>
+          <p><strong>Resolute Artists Agency</strong><br>
+            Morgan Wolfe<br>
+            <a href="mailto:team@resoluteartistsagency.com">team@resoluteartistsagency.com</a><br>
+            <a href="tel:+12127397856">212.739.7856</a></p>
+        </div>
+      </div>
+
+      <div class="row">
+        <div><h3>Find me</h3>
+          <p><a href="https://www.instagram.com/charnot" target="_blank" rel="noopener">Instagram</a>
+          <br><a href="https://www.imdb.com/name/nm15708032/" target="_blank" rel="noopener">IMDb</a>
+          <br><a href="https://resumes.actorsaccess.com/charjones" target="_blank" rel="noopener">Actors Access</a>
+          <br><a href="https://app.castingnetworks.com/talent/public-profile/d6741528-69ba-11ed-a803-17445fb00321" target="_blank" rel="noopener">Casting Networks</a>
+          <br><a href="https://www.youtube.com/@charjonesactor/videos" target="_blank" rel="noopener">YouTube</a></p>
+        </div>
+        <div><h3>Resume</h3>
+          <a class="btn" href="images/Res.pdf" target="_blank" rel="noopener">Download resume</a>
         </div>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 </main>
 
 <div class="lb" id="lb" role="dialog" aria-label="Photo viewer"><span class="x">×</span><img alt=""><p></p></div>
