@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Char Jones | Actor</title>
+<title>Char Jones | Actor · Dancer · Producer | New York</title>
 <meta name="description" content="Char Jones, actor based in New York. Reel, headshots, resume and contact.">
-<meta property="og:title" content="Char Jones | Actor | Dancer | Writer | Producer">
+<meta property="og:title" content="Char Jones | Actor · Dancer · Producer | New York">
 <meta property="og:description" content="Char Jones, actor based in New York. Reel, headshots, resume and contact.">
 <meta property="og:image" content="https://charjonesactor.github.io/images/CJ2.jpg">
 <meta property="og:url" content="https://charjonesactor.github.io/">
@@ -23,7 +23,7 @@
 html{scroll-behavior:smooth;min-height:100%}
 body{background:var(--bg);background:linear-gradient(165deg,var(--bgtop) 0%,var(--bgmid) 45%,var(--bgend) 100%) fixed;color:var(--ink);font-family:'Archivo','Helvetica Neue',Arial,sans-serif;font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;min-height:100vh}
 a{color:inherit}
-a:focus-visible,button:focus-visible{outline:2px solid var(--ink);outline-offset:4px}
+a:focus-visible,button:focus-visible,img:focus-visible,figure:focus-visible{outline:2px solid var(--ink);outline-offset:4px}
 header{display:flex;justify-content:space-between;align-items:center;padding:28px 4vw;position:sticky;top:0;background:rgba(232,228,219,.78);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);z-index:5}
 .logo{font-weight:800;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;font-size:15px}
 nav{display:flex;gap:28px}
@@ -36,7 +36,9 @@ main{padding:0 4vw 80px;min-height:70vh}
 @media(prefers-reduced-motion:reduce){.view.on{animation:none}html{scroll-behavior:auto}.card,.card img{transition:none}}
 h1{display:block;width:max-content;white-space:nowrap;font-weight:800;text-transform:uppercase;letter-spacing:-.02em;line-height:.9;font-size:12vw;margin:3vh 0 1.5vh}
 h2{font-weight:800;text-transform:uppercase;letter-spacing:-.01em;font-size:clamp(36px,7vw,84px);line-height:1;margin:4vh 0 5vh}
-.sub{text-transform:uppercase;letter-spacing:.2em;font-size:13px;color:var(--soft);margin-bottom:6vh}
+.sub{text-transform:uppercase;letter-spacing:.2em;font-size:13px;color:var(--soft)}
+.stats{text-transform:uppercase;letter-spacing:.16em;font-size:12px;color:var(--soft);margin-top:4px}
+.stats.first{margin-top:10px}
 
 /* photo grids */
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
@@ -44,7 +46,7 @@ h2{font-weight:800;text-transform:uppercase;letter-spacing:-.01em;font-size:clam
 .grid img:hover{filter:saturate(1.1)}
 
 /* reel (home) */
-.reel{margin-top:10vh}
+.reel{margin-top:8vh}#heads{margin-top:5vh}.rsm{display:flex;flex-wrap:wrap;gap:14px}
 .reel .frame{position:relative;max-width:1100px}
 .reel iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:16px;background:#1d181214;display:block}
 
@@ -64,6 +66,7 @@ h2{font-weight:800;text-transform:uppercase;letter-spacing:-.01em;font-size:clam
 .card:hover{transform:translateY(-4px)}
 .card:hover .ph{outline-color:var(--ink)}
 .card:hover img{transform:scale(1.04);filter:grayscale(1)}
+.card.big{cursor:zoom-in}
 .card p{margin-top:16px;text-transform:uppercase;letter-spacing:.12em;font-size:13px;font-weight:700}
 .card p span{display:block;font-weight:400;color:var(--soft);margin-top:2px}
 
@@ -71,19 +74,22 @@ h2{font-weight:800;text-transform:uppercase;letter-spacing:-.01em;font-size:clam
 .about{display:grid;grid-template-columns:minmax(240px,1fr) 1.4fr;gap:5vw;align-items:start}
 .about img{width:100%;aspect-ratio:4/5;object-fit:cover}
 .about p{font-family:'Space Grotesk','Helvetica Neue',Arial,sans-serif;max-width:36em;margin-bottom:1.2em;font-size:18px;line-height:1.65}
+.about p.skills{font-family:'Archivo',sans-serif;text-transform:uppercase;letter-spacing:.12em;font-size:13px;color:var(--soft)}
 .btn{display:inline-block;margin-top:12px;border:1px solid var(--ink);padding:12px 26px;text-transform:uppercase;letter-spacing:.14em;font-size:13px;font-weight:500;text-decoration:none}
 .btn:hover{background:var(--ink);color:var(--bg)}
-.contact a.big{display:block;font-weight:800;text-transform:uppercase;font-size:clamp(28px,6vw,72px);line-height:1.1;text-decoration:none;margin-bottom:2vh;overflow-wrap:anywhere}
-.contact a.big:hover{color:var(--soft)}
+.press{margin-top:6vh;border-top:1px solid var(--line);padding-top:24px}
+.press blockquote{margin-bottom:22px;max-width:36em}
+.press blockquote p{font-size:20px;margin-bottom:6px}
+.press cite{font-style:normal;text-transform:uppercase;letter-spacing:.12em;font-size:12px;color:var(--soft)}
+.contact .reps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:32px}
 .contact .row{margin-top:6vh;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:24px;border-top:1px solid var(--line);padding-top:24px}
 .contact h3{text-transform:uppercase;letter-spacing:.14em;font-size:12px;color:var(--soft);font-weight:500;margin-bottom:6px}
-.contact .reps{margin-top:6vh;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:32px;border-top:1px solid var(--line);padding-top:24px}
-.rep img{height:96px;max-width:220px;object-fit:contain;object-position:left;display:block;margin-bottom:16px}
+.contact .rephead{margin-bottom:18px}
+.rep img{height:96px;width:auto;max-width:220px;object-fit:contain;object-position:left;display:block;margin-bottom:18px}
 .rep p{overflow-wrap:anywhere}
 .rep strong{font-weight:700}
-  
-/* more page */
-.rsm{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-bottom:8vh}
+
+/* media page */
 .mhead{font-weight:800;text-transform:uppercase;letter-spacing:.06em;font-size:clamp(20px,3vw,32px);padding-bottom:12px;margin:0 0 20px;border-bottom:1px solid var(--line)}
 .bts{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}
 .bts figure{cursor:zoom-in}
@@ -94,8 +100,12 @@ h2{font-weight:800;text-transform:uppercase;letter-spacing:-.01em;font-size:clam
 .lb{display:none;position:fixed;inset:0;background:#1d1812ee;z-index:20;flex-direction:column;align-items:center;justify-content:center;padding:4vw;cursor:zoom-out}
 .lb.on{display:flex}
 .lb img{max-width:100%;max-height:80vh;object-fit:contain}
-.lb p{color:#eae6e0;margin-top:14px;text-transform:uppercase;letter-spacing:.14em;font-size:13px}
-.lb .x{position:absolute;top:18px;right:24px;color:#eae6e0;font-size:34px;line-height:1}
+.lb p{color:#eae6e0;margin-top:14px;text-transform:uppercase;letter-spacing:.14em;font-size:13px;min-height:1.6em}
+.lb button{position:absolute;background:none;border:0;color:#eae6e0;cursor:pointer;line-height:1;padding:12px}
+.lb .x{top:14px;right:18px;font-size:34px}
+.lb .nav{top:50%;transform:translateY(-50%);font-size:44px}
+.lb .prev{left:1vw}.lb .next{right:1vw}
+.lb.single .nav{display:none}
 
 footer{padding:32px 4vw 40px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--soft)}
 .fsocial{display:flex;flex-wrap:wrap;gap:26px;align-items:center;padding-bottom:22px;margin-bottom:22px;border-bottom:1px solid var(--line)}
@@ -114,15 +124,16 @@ header{position:static;flex-direction:column;align-items:flex-start;gap:12px;pad
 nav{flex-wrap:wrap;gap:8px 20px}nav a{font-size:12px}
 main{padding:0 5vw 60px}
 .grid{grid-template-columns:1fr 1fr;gap:8px}
-.reel{margin-top:6vh}
+.reel{margin-top:4vh}
 .cards{grid-template-columns:1fr;gap:24px}
 .card p{font-size:12px}
 .icons{gap:22px}.icons img{height:30px}
 .about{grid-template-columns:1fr;gap:24px}.about p{font-size:16px}
-.contact a.big{font-size:clamp(20px,6.4vw,40px);text-transform:none}
+.rep img{height:72px}
 .btn{display:block;text-align:center}
 footer{padding:24px 5vw 32px}.vids{grid-template-columns:1fr}
 .bts{grid-template-columns:1fr 1fr;gap:8px}
+.lb .nav{font-size:34px}
 }
 </style>
 </head>
@@ -133,7 +144,7 @@ footer{padding:24px 5vw 32px}.vids{grid-template-columns:1fr}
     <a href="#home" data-v="home">Home</a>
     <a href="#work" data-v="work">Work</a>
     <a href="#about" data-v="about">About</a>
-    <a href="#more" data-v="more">More</a>
+    <a href="#media" data-v="media">Media</a>
     <a href="#contact" data-v="contact">Contact</a>
   </nav>
 </header>
@@ -143,6 +154,8 @@ footer{padding:24px 5vw 32px}.vids{grid-template-columns:1fr}
   <section class="view" id="home">
     <h1 id="name">Char Jones</h1>
     <p class="sub">Actor &middot; New York</p>
+    <p class="stats first">AEA &middot; SAG-AFTRA</p>
+
     <div class="grid" id="heads"></div>
 
     <div class="reel">
@@ -151,7 +164,6 @@ footer{padding:24px 5vw 32px}.vids{grid-template-columns:1fr}
         <iframe src="https://www.youtube-nocookie.com/embed/ys-yy2V2jEg?rel=0" title="Char Jones acting reel" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
       </div>
     </div>
-
     <div class="icons" id="icons"></div>
   </section>
 
@@ -170,20 +182,17 @@ footer{padding:24px 5vw 32px}.vids{grid-template-columns:1fr}
         <p>Char Jones grew up with a Broadway character-actor father and a drama-teacher mother in a big, theatrical, sing-at-the-dinner-table kind of family. Despite a brief detour into the tech world, Char recently pivoted full-time to classical acting, storytelling, clowning, and everything that happens in between. </p>
         <p>Char is based in New York City, where she grew up, and has ties to Los Angeles and Chicago. She made her professional debut at the age of eight as Bo Gorden in Off the Map, and her acting career has since forayed into film, television, regional theatre, and Off-Broadway. She holds both a Bachelor’s and Master’s degree in Computer Science from Northwestern University, where she also studied Theatre and Dance. Char is classically trained and has studied with the Royal Shakespeare Company, Juilliard Extension Program, T. Schreiber Studio, Katie Cappiello, UCB, and Prague Shakespeare Company. She is also a trained aerialist, dancer, and diver.</p>
         <p>Alongside acting, Char has spent plenty of time on the other side of the business. She has worked on The 25th Annual Putnam County Spelling Bee Off-Broadway and The Rocky Horror Show on Broadway, as well as with the Amateur Comedy Club and Theatre for Young Audiences programs throughout the Northeast. Earlier in her career, she worked in talent management at IMG Models and supported Ronan Farrow at Ronan Production Group, working on projects across The New Yorker, HBO, and Audible. Having worked both onstage and behind the scenes, Char feels a deep appreciation for artists, journalists, & creatives. Please reach out on the contacts page for any inquiries.</p>
-        <a class="btn" href="images/Res.pdf" target="_blank" rel="noopener">Download resume</a>
+        <p class="skills">Skills: Aerial &middot; Dance &middot; Diving &middot; Classical / Shakespeare &middot; Clowning &middot; Sketch Comedy</p>
+        <p class="skills" id="accents" hidden></p>
         <a class="btn" href="#contact">Get in touch</a>
       </div>
     </div>
+    <div class="press" id="press" hidden></div>
   </section>
 
-  <!-- MORE -->
-  <section class="view" id="more">
-    <h2>More</h2>
-    <h3 class="mhead">Resume</h3>
-    <div class="rsm">
-      <a class="btn" href="images/Res.pdf" target="_blank" rel="noopener">View Resume</a>
-      <a class="btn" href="images/Res.pdf" download>Download Resume</a>
-    </div>
+  <!-- MEDIA -->
+  <section class="view" id="media">
+    <h2>Media</h2>
     <h3 class="mhead">More photos</h3>
     <div class="grid" id="morephotos"></div>
 
@@ -192,53 +201,63 @@ footer{padding:24px 5vw 32px}.vids{grid-template-columns:1fr}
 
     <h3 class="mhead" style="margin-top:8vh">Voiceover</h3>
     <div class="vids" id="vids"></div>
+
+    <h3 class="mhead" style="margin-top:8vh">Resume</h3>
+    <div class="rsm">
+      <a class="btn" href="images/Res.pdf" target="_blank" rel="noopener">View resume (PDF)</a>
+      <a class="btn" href="images/Res.pdf" download>Download</a>
+    </div>
   </section>
 
   <!-- CONTACT -->
   <section class="view contact" id="contact">
-  <h2>Contact</h2>
-  <div class="about">
-    <img src="images/digidance.jpg" alt="Char Jones dancing"><!-- change to any photo -->
-    <div>
-      <a class="big" href="mailto:charjonesactor@gmail.com">Email Me</a>
+    <h2>Contact</h2>
+    <div class="about">
+      <img src="images/digidance.jpg" alt="Char Jones dancing"><!-- change to any photo -->
+      <div>
+        <h3 class="rephead">Representation</h3>
+        <div class="reps">
+          <div class="rep">
+            <img src="images/ACMlogo.png" alt="Alison Caiola Management logo">
+            <h3>Manager</h3>
+            <p><strong>Alison Caiola Management</strong><br>
+              Alison Caiola<br>
+              <a href="mailto:alisoncaiola@gmail.com">alisoncaiola@gmail.com</a><br>
+              <a href="tel:+16317869630">631.786.9630</a></p>
+          </div>
+          <div class="rep">
+            <img src="images/RAAlogo.png" alt="Resolute Artists Agency logo">
+            <h3>Legit</h3>
+            <p><strong>Resolute Artists Agency</strong><br>
+              Morgan Wolfe<br>
+              <a href="mailto:team@resoluteartistsagency.com">team@resoluteartistsagency.com</a><br>
+              <a href="tel:+12127397856">212.739.7856</a></p>
+          </div>
+        </div>
 
-      <div class="reps">
-        <div class="rep">
-          <img src="images/ACMlogo.png" alt="Alison Caiola Management logo">
-          <h3>Manager</h3>
-          <p><strong>Alison Caiola Management</strong><br>
-            Alison Caiola<br>
-            <a href="mailto:alisoncaiola@gmail.com">alisoncaiola@gmail.com</a><br>
-            <a href="tel:+16317869630">631.786.9630</a></p>
-        </div>
-        <div class="rep">
-          <img src="images/RAAlogo.png" alt="Resolute Artists Agency logo">
-          <h3>Legit</h3>
-          <p><strong>Resolute Artists Agency</strong><br>
-            Morgan Wolfe<br>
-            <a href="mailto:team@resoluteartistsagency.com">team@resoluteartistsagency.com</a><br>
-            <a href="tel:+12127397856">212.739.7856</a></p>
-        </div>
-      </div>
-
-      <div class="row">
-        <div><h3>Find me</h3>
-          <p><a href="https://www.instagram.com/charnot" target="_blank" rel="noopener">Instagram</a>
-          <br><a href="https://www.imdb.com/name/nm15708032/" target="_blank" rel="noopener">IMDb</a>
-          <br><a href="https://resumes.actorsaccess.com/charjones" target="_blank" rel="noopener">Actors Access</a>
-          <br><a href="https://app.castingnetworks.com/talent/public-profile/d6741528-69ba-11ed-a803-17445fb00321" target="_blank" rel="noopener">Casting Networks</a>
-          <br><a href="https://www.youtube.com/@charjonesactor/videos" target="_blank" rel="noopener">YouTube</a></p>
-        </div>
-        <div><h3>Resume</h3>
-          <a class="btn" href="images/Res.pdf" target="_blank" rel="noopener">Download resume</a>
+        <div class="row">
+          <div><h3>Find me</h3>
+            <p><a href="https://www.instagram.com/charnot" target="_blank" rel="noopener">Instagram</a>
+            <br><a href="https://www.imdb.com/name/nm15708032/" target="_blank" rel="noopener">IMDb</a>
+            <br><a href="https://resumes.actorsaccess.com/charjones" target="_blank" rel="noopener">Actors Access</a>
+            <br><a href="https://app.castingnetworks.com/talent/public-profile/d6741528-69ba-11ed-a803-17445fb00321" target="_blank" rel="noopener">Casting Networks</a>
+            <br><a href="https://www.youtube.com/@charjonesactor/videos" target="_blank" rel="noopener">YouTube</a></p>
+          </div>
+          <div><h3>General inquiries</h3>
+            <a class="btn" href="mailto:charjonesactor@gmail.com">Email me</a>
+          </div>
         </div>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 </main>
 
-<div class="lb" id="lb" role="dialog" aria-label="Photo viewer"><span class="x">×</span><img alt=""><p></p></div>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer">
+  <button class="x" aria-label="Close">×</button>
+  <button class="nav prev" aria-label="Previous photo">‹</button>
+  <img alt=""><p></p>
+  <button class="nav next" aria-label="Next photo">›</button>
+</div>
 <footer><div class="fsocial" id="fsocial"></div><div class="fline"><span>&copy; <span id="yr"></span> Char Jones</span><span>Site by Char Jones</span></div></footer>
 
 <script>
@@ -246,7 +265,7 @@ footer{padding:24px 5vw 32px}.vids{grid-template-columns:1fr}
 // Every {...} item in a list needs a comma after it, except the last one.
 
 const headshots = ["images/CJ2.jpg","images/CJ118.jpg","images/CJ3.jpg","images/CJhs.png"];
-// "More" tab: everything else.
+// "Media" tab: everything else.
 const morePhotos = ["images/CJcu.png","images/CJeff-3.jpg","images/ProfessionalHeadshot.png","images/CharJ111.jpg","images/headshot1.jpg","images/headshot2.jpg","images/headshot.png","images/headshot4.jpg","images/headshot3.jpg","images/headshot5.png","images/CH-lace.jpg","images/CJ-headshot.jpg"];
 
 const icons = [
@@ -259,6 +278,7 @@ const icons = [
   {label:"LinkedIn",      icon:"images/icons/link.png",  url:"https://www.linkedin.com/in/charlotte-jones-4a11981b5/"}
 ];
 
+// Items with big:true open the photo larger on click instead of linking out.
 const work = [
   {name:"Film / TV", items:[
     {img:"images/peaked.png", url:"https://www.imdb.com/title/tt35667402/fullcredits/?ref_=tt_cst_sm", title:"Peaked (upcoming)", note:"Erin"},
@@ -281,15 +301,29 @@ const work = [
     {img:"images/enemy.png", url:"https://theaterforthenewcity.net/shows/an-enemy-of-the-people/", title:"Enemy of the People", note:"Ejlif"}
   ]},
   {name:"SNL", items:[
-    {img:"images/farm.png", url:"https://youtu.be/76bXoIr9M3k?si=ednZ8OO1flAGURwZ", title:"Tampon Farm", note:""},
-    {img:"images/beach.png", url:"https://youtu.be/BinH9aMYro4?si=f3qrx9Q94Nvx1zxQ", title:"Lake Beach", note:""},
-    {img:"images/snl.png", url:"https://youtu.be/HmfDtObv1tg?si=wnFwGKziZR4ypqBl", title:"We Got Too High", note:""},
-    {img:"images/bowen.png", url:"https://youtu.be/VsBSCj2oqwU?si=tIh5jIbanKoGxjJI", title:"Bowen's Straight", note:""},
-    {img:"images/conf.png", url:"https://youtu.be/KEeznesHIk4?si=xyY6DKveU0PQgNLn", title:"Confidence Class", note:""}
+    {img:"images/farm.png", url:"https://youtu.be/76bXoIr9M3k?si=ednZ8OO1flAGURwZ", title:"Tampon Farm", note:"Featured"},
+    {img:"images/beach.png", url:"https://youtu.be/BinH9aMYro4?si=f3qrx9Q94Nvx1zxQ", title:"Lake Beach", note:"Featured"},
+    {img:"images/snl.png", url:"https://youtu.be/HmfDtObv1tg?si=wnFwGKziZR4ypqBl", title:"We Got Too High", note:"Featured"},
+    {img:"images/bowen.png", url:"https://youtu.be/VsBSCj2oqwU?si=tIh5jIbanKoGxjJI", title:"Bowen's Straight", note:"Featured"},
+    {img:"images/conf.png", url:"https://youtu.be/KEeznesHIk4?si=xyY6DKveU0PQgNLn", title:"Confidence Class", note:"Featured"}
   ]}
 ];
 
-// YouTube videos on the More page (reel now lives on Home). ID = the part after youtu.be/ (before any "?")
+// Press & reviews (shows on the About page once you add one). Example:
+// {quote:"A scene-stealer.", source:"Publication Name"},
+const press = [
+  {quote:"Team player.", source:"Source (placeholder)"},
+  {quote:"Hilarious.", source:"Source (placeholder)"},
+  {quote:"Moves like a dream.", source:"Source (placeholder)"},
+  {quote:"I’ve given ten students the same scene and they all do it the same way, except Charlotte.", source:"Teacher (placeholder)"},
+  {quote:"Never seen anyone like her.", source:"Source (placeholder)"},
+  {quote:"A show-stealer.", source:"Source (placeholder)"}
+];
+
+// Accents line on the About page (hidden until you add some). Example: ["American (General)","British (RP)"]
+const accents = [];
+
+// YouTube videos on the Media page. ID = the part after youtu.be/ (before any "?")
 const videos = [
   {id:"mrXeWzvyv5I", title:"Commercial Reel"},
   {id:"JHgkTIz1Pho", title:"Animation Reel"}
@@ -321,33 +355,62 @@ const bts = [
 ];
 // --------------------
 const imgs = (a,l)=>a.map((s,i)=>`<img src="${s}" alt="Char Jones headshot ${i+1}" loading="${l&&i<3?'eager':'lazy'}">`).join('');
-document.getElementById('heads').innerHTML = imgs(headshots,true);
-document.getElementById('morephotos').innerHTML = imgs(morePhotos,false);
-document.getElementById('bts').innerHTML = bts.map(b=>`<figure><img src="${b.img}" alt="${b.cap}" loading="lazy"><figcaption>${b.cap}</figcaption></figure>`).join('');
-document.getElementById('vids').innerHTML = videos.map(v=>`<div><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/${v.id}" title="${v.title}" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><p>${v.title}</p></div>`).join('');
+const $ = id=>document.getElementById(id);
+$('heads').innerHTML = imgs(headshots,true);
+$('morephotos').innerHTML = imgs(morePhotos,false);
+$('bts').innerHTML = bts.map(b=>`<figure><img src="${b.img}" alt="${b.cap}" loading="lazy"><figcaption>${b.cap}</figcaption></figure>`).join('');
+$('vids').innerHTML = videos.map(v=>`<div><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/${v.id}" title="${v.title}" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><p>${v.title}</p></div>`).join('');
 const link = i=>`<a href="${i.url}" target="_blank" rel="noopener" aria-label="${i.label}"><img src="${i.icon}" alt="${i.label}" onerror="this.replaceWith(document.createTextNode('${i.label}'))"></a>`;
-document.getElementById('fsocial').innerHTML = social.map(link).join('');
-document.getElementById('icons').innerHTML = icons.map(link).join('');
-function fit(){const h=document.getElementById('name');if(!h||!h.offsetParent)return;h.style.fontSize='100px';const w=h.parentElement.clientWidth;h.style.fontSize=Math.floor(100*w/h.getBoundingClientRect().width)+'px';}
+$('fsocial').innerHTML = social.map(link).join('');
+$('icons').innerHTML = icons.map(link).join('');
+if(press.length){$('press').hidden=false;$('press').innerHTML='<h3 class="mhead">Press</h3>'+press.map(p=>`<blockquote><p>“${p.quote}”</p><cite>— ${p.source}</cite></blockquote>`).join('');}
+if(accents.length){$('accents').hidden=false;$('accents').textContent='Accents: '+accents.join(' · ');}
+function fit(){const h=$('name');if(!h||!h.offsetParent)return;h.style.fontSize='100px';const w=h.parentElement.clientWidth;h.style.fontSize=Math.floor(100*w/h.getBoundingClientRect().width)+'px';}
 addEventListener('resize',fit);
 if(document.fonts)document.fonts.ready.then(fit);
 
-// full-screen viewer for headshots, more photos and behind-the-scenes
-const lb = document.getElementById('lb');
-function openLb(src,cap){lb.querySelector('img').src=src;lb.querySelector('p').textContent=cap||'';lb.classList.add('on');}
-document.getElementById('bts').addEventListener('click',e=>{const f=e.target.closest('figure');if(!f)return;openLb(f.querySelector('img').src,f.querySelector('figcaption').textContent);});
-['heads','morephotos'].forEach(id=>document.getElementById(id).addEventListener('click',e=>{if(e.target.tagName==='IMG')openLb(e.target.src,'');}));
-lb.addEventListener('click',()=>lb.classList.remove('on'));
-addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('on');});
+// full-screen viewer with next/previous (buttons, arrow keys, swipe)
+const lb=$('lb'),lbi=lb.querySelector('img'),lbp=lb.querySelector('p');
+let gal=[],gi=0,lastFocus=null;
+function showLb(){const g=gal[gi];lbi.src=g.src;lbi.alt=g.cap||'';lbp.textContent=g.cap||'';lb.classList.toggle('single',gal.length<2);lb.classList.add('on');}
+function openLb(list,i){gal=list;gi=i;lastFocus=document.activeElement;showLb();lb.querySelector('.x').focus();}
+function step(d){if(gal.length<2)return;gi=(gi+gal.length+d)%gal.length;showLb();}
+function closeLb(){lb.classList.remove('on');if(lastFocus&&lastFocus.focus)lastFocus.focus();}
+lb.addEventListener('click',e=>{if(!e.target.closest('.nav'))closeLb();});
+lb.querySelector('.prev').addEventListener('click',()=>step(-1));
+lb.querySelector('.next').addEventListener('click',()=>step(1));
+addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==='Escape')closeLb();if(e.key==='ArrowLeft')step(-1);if(e.key==='ArrowRight')step(1);});
+let tx=null;
+lb.addEventListener('touchstart',e=>{tx=e.touches[0].clientX;},{passive:true});
+lb.addEventListener('touchend',e=>{if(tx===null)return;const d=e.changedTouches[0].clientX-tx;tx=null;if(Math.abs(d)>50)step(d>0?-1:1);});
 
-document.getElementById('worksecs').innerHTML = work.map(w=>`<div class="wsec"><h3>${w.name}</h3><div class="cards">${w.items.map(i=>`<a class="card" href="${i.url}" target="_blank" rel="noopener"><div class="ph"><img src="${i.img}" alt="${i.title||w.name}" loading="lazy"></div>${i.title?`<p>${i.title} <span>${i.note||''}</span></p>`:''}</a>`).join('')}</div></div>`).join('');
-document.getElementById('yr').textContent = new Date().getFullYear();
+// make every photo clickable AND keyboard-accessible (Tab to focus, Enter/Space to open)
+function gallery(id,isFig){
+  const items=[...$(id).querySelectorAll(isFig?'figure':'img')];
+  const list=()=>items.map(el=>{const im=el.tagName==='IMG'?el:el.querySelector('img');const c=el.querySelector('figcaption');return{src:im.src,cap:c?c.textContent:''};});
+  items.forEach((el,i)=>{
+    el.tabIndex=0;el.setAttribute('role','button');
+    el.setAttribute('aria-label',(isFig?el.querySelector('figcaption').textContent:'Photo '+(i+1))+' – open larger');
+    const go=()=>openLb(list(),i);
+    el.addEventListener('click',go);
+    el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go();}});
+  });
+}
+gallery('heads');gallery('morephotos');gallery('bts',true);
+
+$('worksecs').innerHTML = work.map(w=>`<div class="wsec"><h3>${w.name}</h3><div class="cards">${w.items.map(i=>`<a class="card${i.big?' big':''}" href="${i.big?i.img:i.url}" ${i.big?'':'target="_blank" rel="noopener"'}><div class="ph"><img src="${i.img}" alt="${i.title||w.name}" loading="lazy"></div>${i.title?`<p>${i.title} <span>${i.note||''}</span></p>`:''}</a>`).join('')}</div></div>`).join('');
+$('worksecs').addEventListener('click',e=>{const c=e.target.closest('.card.big');if(!c)return;e.preventDefault();openLb([{src:c.querySelector('img').src,cap:c.querySelector('p').firstChild.textContent.trim()}],0);});
+$('yr').textContent = new Date().getFullYear();
+
+const base='Char Jones | Actor · Dancer · Producer | New York';
 function show(){
-  const h = (location.hash||'#home').slice(1);
-  const v = document.getElementById(h) ? h : 'home';
+  let h = (location.hash||'#home').slice(1);
+  if(h==='more')h='media'; // old links still work
+  const v = $(h)&&$(h).classList.contains('view') ? h : 'home';
   document.querySelectorAll('.view').forEach(e=>e.classList.toggle('on',e.id===v));
   document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.dataset.v===v));
   document.body.dataset.view=v;
+  document.title = v==='home' ? base : v[0].toUpperCase()+v.slice(1)+' | Char Jones';
   fit();
   window.scrollTo(0,0);
 }
