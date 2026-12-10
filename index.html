@@ -81,11 +81,13 @@ h2{font-weight:800;text-transform:uppercase;letter-spacing:-.01em;font-size:clam
 .press blockquote{margin-bottom:22px;max-width:36em}
 .press blockquote p{font-size:20px;margin-bottom:6px}
 .press cite{font-style:normal;text-transform:uppercase;letter-spacing:.12em;font-size:12px;color:var(--soft)}
-.contact .reps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:32px}
+.rep{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;padding:22px 0;border-top:1px solid var(--line)}
+.rep img{width:160px;height:80px;object-fit:contain;object-position:left;display:block}
+.rep>div{flex:1 1 260px;min-width:0}
+.about .rep p{font-size:16px;margin:0}
 .contact .row{margin-top:6vh;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:24px;border-top:1px solid var(--line);padding-top:24px}
 .contact h3{text-transform:uppercase;letter-spacing:.14em;font-size:12px;color:var(--soft);font-weight:500;margin-bottom:6px}
 .contact .rephead{margin-bottom:18px}
-.rep img{height:96px;width:auto;max-width:220px;object-fit:contain;object-position:left;display:block;margin-bottom:18px}
 .rep p{overflow-wrap:anywhere}
 .rep strong{font-weight:700}
 
@@ -129,7 +131,6 @@ main{padding:0 5vw 60px}
 .card p{font-size:12px}
 .icons{gap:22px}.icons img{height:30px}
 .about{grid-template-columns:1fr;gap:24px}.about p{font-size:16px}
-.rep img{height:72px}
 .btn{display:block;text-align:center}
 footer{padding:24px 5vw 32px}.vids{grid-template-columns:1fr}
 .bts{grid-template-columns:1fr 1fr;gap:8px}
@@ -179,9 +180,9 @@ footer{padding:24px 5vw 32px}.vids{grid-template-columns:1fr}
       <img src="images/CharJonesHeadshot.png" alt="Char Jones headshot">
       <div>
         <p>Char Jones grew up Charlotte Jones and underwent a name chop when she learned she was the 18th Charlotte Jones on the block. She was raised by a Broadway character-actor father, John Christopher Jones, and a drama-teacher-comedian-writer mother, Mary Coudal, in a big, theatrical, sing-at-the-dinner-table family. </p>
-        <p>Char is based in New York City, where she grew up, and has ties to Los Angeles and Chicago. She made her professional debut at the age of eight as Bo Groden in a Regional Production of Off the Map. Since then, her acting career has forayed into film, television, more regional theatre, and Off-Broadway. <p></p>
-        She holds both a Bachelor’s and Master’s degree in Computer Science from Northwestern University (which is where she leaned to code this website). Char is classically trained and has studied with the Royal Shakespeare Company, Juilliard Extension Program, T. Schreiber Studio, Katie Cappiello, UCB, and Prague Shakespeare Company. She is also a trained aerialist, dancer, and diver.</p>
-        <p>Behind the scenes, Charlotte worked on The 25th Annual Putnam County Spelling Bee at New World Stages and The Rocky Horror Show st Studio 54, as well as with the Amateur Comedy Club and Theatre for Young Audiences programs throughout the Northeast. She previously worked in talent management at IMG Models and supported Ronan Farrow at Ronan Production Group, working on projects across The New Yorker, HBO, and Audible. Char feels a deep appreciation for artists, journalists, & creatives. Please reach out on the contacts page for any inquiries.</p>
+        <p>Char is based in New York City, where she grew up, and has ties to Los Angeles and Chicago. She made her professional debut at the age of eight as Bo Groden in a regional production of Off the Map. Since then, her acting career has forayed into film, television, more regional theatre, and Off-Broadway.
+        She holds both a Bachelor’s and Master’s degree in Computer Science from Northwestern University (which is where she learned to code this website). Char is classically trained and has studied with the Royal Shakespeare Company, Juilliard Extension Program, T. Schreiber Studio, Katie Cappiello, UCB, and Prague Shakespeare Company. She is also a trained aerialist, dancer, and diver.</p>
+        <p>Behind the scenes, Charlotte worked on The 25th Annual Putnam County Spelling Bee at New World Stages and The Rocky Horror Show at Studio 54, as well as with the Amateur Comedy Club and Theatre for Young Audiences programs throughout the Northeast. She previously worked in talent management at IMG Models and supported Ronan Farrow at Ronan Production Group, working on projects across The New Yorker, HBO, and Audible. Char feels a deep appreciation for artists, journalists, & creatives. Please reach out on the contacts page for any inquiries.</p>
         <p class="skills">Skills: Aerial &middot; Dance &middot; Splits &middot; Contortion &middot; Diving &middot; Lifeguard &middot; Classical / Shakespeare &middot; Clown &middot; Can Lick Elbow!</p>
         <p class="skills" id="accents" hidden></p>
         <a class="btn" href="#contact">Get in touch</a>
@@ -219,19 +220,32 @@ footer{padding:24px 5vw 32px}.vids{grid-template-columns:1fr}
         <div class="reps">
           <div class="rep">
             <img src="images/ACMlogo.png" alt="Alison Caiola Management logo">
-            <h3>Manager</h3>
-            <p><strong>Alison Caiola Management</strong><br>
-              Alison Caiola<br>
-              <a href="mailto:alisoncaiola@gmail.com">alisoncaiola@gmail.com</a><br>
-              <a href="tel:+16317869630">631.786.9630</a></p>
+            <div>
+              <h3>Manager</h3>
+              <p><strong>Alison Caiola Management</strong><br>
+                Alison Caiola<br>
+                <a href="mailto:alisoncaiola@gmail.com">alisoncaiola@gmail.com</a><br>
+                <a href="tel:+16317869630">631.786.9630</a></p>
+            </div>
           </div>
           <div class="rep">
             <img src="images/RAAlogo.png" alt="Resolute Artists Agency logo">
-            <h3>Legit</h3>
-            <p><strong>Resolute Artists Agency</strong><br>
-              Morgan Wolfe<br>
-              <a href="mailto:team@resoluteartistsagency.com">team@resoluteartistsagency.com</a><br>
-              <a href="tel:+12127397856">212.739.7856</a></p>
+            <div>
+              <h3>Legit</h3>
+              <p><strong>Resolute Artists Agency</strong><br>
+                Morgan Wolfe<br>
+                <a href="mailto:team@resoluteartistsagency.com">team@resoluteartistsagency.com</a><br>
+                <a href="tel:+12127397856">212.739.7856</a></p>
+            </div>
+          </div>
+          <div class="rep">
+            <img src="images/stew.png" alt="Stewart Talent logo">
+            <div>
+              <h3>Commercial</h3>
+              <p><strong>Stewart Talent</strong><br>
+                <a href="mailto:phil@stewarttalent.com">phil@stewarttalent.com</a><br>
+                <a href="tel:+12123155505">212.315.5505</a></p>
+            </div>
           </div>
         </div>
 
@@ -312,14 +326,11 @@ const work = [
 // Press & reviews (shows on the About page once you add one). Example:
 // {quote:"A scene-stealer.", source:"Publication Name"},
 const press = [
-  {quote:"When she is on stage, you just can't take your eye off her. A total show-stealer", source:"Audience Member"},
-  {quote:"I’ve given ten students the same scene and they all do it the same way, except Charlotte. She is uniquely unique.", source:" Former Teacher"},
-  {quote:"Inventive, Creative, Team player, Hilarious", source:"Collaborator"},
-  {quote:"That's Hot.", source:"Emma Mackey"}
+  {quote:"I’ve given ten students the same scene and they all do it the same way, except Charlotte. She is uniquely unique.", source:"Former Teacher"}
 ];
 
 // Accents line on the About page (hidden until you add some). Example: ["American (General)","British (RP)"]
-const accents = ["British (RP)", "New Jersey", "Staten Island", "Southern American", "French", "Appalachain", "Valley", "Russian", "Mid-Atlantic"];
+const accents = ["British (RP)", "New Jersey", "Staten Island", "Southern American", "French", "Appalachian", "Valley", "Russian", "Mid-Atlantic"];
 
 // YouTube videos on the Media page. ID = the part after youtu.be/ (before any "?")
 const videos = [
